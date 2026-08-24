@@ -132,7 +132,7 @@ export class CartDrawer {
               ` : ''}
               <div class="cart-breakdown-row">
                 <span>Delivery</span>
-                <span class="free-shipping-tag">FREE (Nationwide COD)</span>
+                <span class="free-shipping-tag">FREE</span>
               </div>
               <div class="cart-breakdown-row total-row">
                 <span>Estimated Total</span>
@@ -145,13 +145,6 @@ export class CartDrawer {
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="4" width="22" height="16" rx="2" ry="2"></rect><line x1="1" y1="10" x2="23" y2="10"></line></svg>
               <span>Place Order</span>
             </button>
-
-            <!-- Trust Pills -->
-            <div class="cart-trust-badges">
-              <span>🛡️ 7-Day Exchange</span>
-              <span>⚡ 2-4 Days Dispatch</span>
-              <span>💵 Pay on Delivery</span>
-            </div>
           </div>
         ` : ''}
       </div>

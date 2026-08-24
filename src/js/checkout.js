@@ -43,10 +43,9 @@ export class CheckoutModal {
         ${this.currentStep === 'form' ? `
           <div class="checkout-header">
             <div class="checkout-brand-bar">
-              <span class="checkout-step-badge">Instant Checkout</span>
-              <h2 class="checkout-title">Cash on Delivery (COD)</h2>
+              <h2 class="checkout-title">Checkout</h2>
             </div>
-            <p class="checkout-subtitle">Enter your delivery address below. Pay the courier in cash when your parcel arrives.</p>
+            <p class="checkout-subtitle">Enter your delivery address below to place your order.</p>
           </div>
 
           <div class="checkout-content-grid">
@@ -115,24 +114,12 @@ export class CheckoutModal {
                   <input type="text" id="checkout-notes" placeholder="e.g. Please call before arriving or deliver after 2 PM" class="form-input" />
                 </div>
 
-                <!-- Payment Option Pill -->
-                <div class="payment-method-box">
-                  <div class="payment-radio-head">
-                    <input type="radio" id="pay-cod" name="payment" checked />
-                    <label for="pay-cod" class="payment-radio-label">
-                      <strong>💵 Cash on Delivery (COD)</strong>
-                      <span class="badge badge-success">No Prepayment Required</span>
-                    </label>
-                  </div>
-                  <p class="payment-desc">Pay in cash directly to the TCS/Leopards courier rider when your package is handed over.</p>
-                </div>
-
                 <button type="submit" class="btn btn-primary btn-block checkout-submit-btn" id="confirm-order-btn" ${this.isSubmitting ? 'disabled' : ''}>
                   ${this.isSubmitting ? `
                     <span class="btn-spinner"></span>
                     <span>Processing Order...</span>
                   ` : `
-                    <span>Place Order (Pay ${formatPrice(total, state.currency)} on Delivery)</span>
+                    <span>Place Order</span>
                     <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
                   `}
                 </button>
@@ -175,25 +162,8 @@ export class CheckoutModal {
                     <span class="free-tag">FREE</span>
                   </div>
                   <div class="pricing-line total-highlight">
-                    <span>Total Cash to Pay</span>
+                    <span>Total</span>
                     <span class="total-amount">${formatPrice(total, state.currency)}</span>
-                  </div>
-                </div>
-
-                <div class="checkout-guarantee-box">
-                  <div class="guarantee-item">
-                    <span class="g-icon">📦</span>
-                    <div>
-                      <strong>Free Luxury Gift Packaging</strong>
-                      <p>Includes micro-fiber cloth & custom pouch</p>
-                    </div>
-                  </div>
-                  <div class="guarantee-item">
-                    <span class="g-icon">🔄</span>
-                    <div>
-                      <strong>7-Day Free Size Exchange</strong>
-                      <p>Hassle-free doorstep swap if size does not fit</p>
-                    </div>
                   </div>
                 </div>
               </div>
