@@ -131,8 +131,8 @@ export function renderProductDetailPage(params = {}) {
                 </button>
 
                 <button class="btn btn-dark btn-lg pdp-instant-buy-btn" id="pdp-instant-buy-btn">
-                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="4" width="22" height="16" rx="2" ry="2"></rect><line x1="1" y1="10" x2="23" y2="10"></line></svg>
-                  <span>Order with Cash on Delivery (COD)</span>
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                  <span>Buy Now</span>
                 </button>
               </div>
             </div>

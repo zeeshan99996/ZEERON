@@ -202,10 +202,10 @@ export function renderHomePage() {
                   </div>
                   <button class="btn btn-primary btn-lg spotlight-add-btn" id="spotlight-add-to-cart" data-id="${featuredProduct.id}">
                     <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path><line x1="3" y1="6" x2="21" y2="6"></line><path d="M16 10a4 4 0 0 1-8 0"></path></svg>
-                    <span>Add to Cart (COD)</span>
+                    <span>Add to Cart</span>
                   </button>
                   <button class="btn btn-dark btn-lg spotlight-instant-btn" id="spotlight-instant-cod" data-id="${featuredProduct.id}">
-                    <span>Instant COD</span>
+                    <span>Buy Now</span>
                   </button>
                 </div>
 
