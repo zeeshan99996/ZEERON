@@ -452,14 +452,21 @@
   border-top: 1px solid #18181b;
   font-size: 0.8125rem;
   color: #64748b;
+  text-align: center;
 }
 
 .footer-bottom-inner {
   display: flex;
-  justify-content: space-between;
+  justify-content: center;
   align-items: center;
-  flex-wrap: wrap;
-  gap: 1rem;
+  text-align: center;
+  width: 100%;
+}
+
+.copyright {
+  text-align: center;
+  margin: 0 auto;
+  color: #64748b;
 }
 
 .payment-partners {
