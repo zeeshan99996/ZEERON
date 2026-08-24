@@ -13,7 +13,7 @@ export function renderContactPage() {
             <span class="current">Contact Us &amp; FAQ</span>
           </div>
           <h1 class="catalog-title">Customer Support &amp; Direct Ordering</h1>
-          <p class="catalog-desc">Have a question regarding ring sizing, parcel tracking, or placing an instant WhatsApp order? Our Karachi fulfillment team is available 7 days a week.</p>
+          <p class="catalog-desc">Have a question regarding ring sizing, parcel tracking, or placing an instant WhatsApp order? Our fulfillment team is available 7 days a week.</p>
         </div>
       </div>
 
@@ -52,7 +52,7 @@ export function renderContactPage() {
                 <div class="cm-icon">📍</div>
                 <div class="cm-content">
                   <strong>Operations & Dispatch Hub</strong>
-                  <span>ZERONE Logistics Center, Shahrah-e-Faisal, Karachi, Pakistan</span>
+                  <span>Sabzwari Town, Multan, Pakistan</span>
                   <span class="subtext">Mon - Sat: 10:00 AM - 9:00 PM (PKT)</span>
                 </div>
               </div>
