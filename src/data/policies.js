@@ -42,7 +42,7 @@ export const POLICIES = {
       },
       {
         heading: 'How to Initiate an Exchange',
-        content: 'Simply send a WhatsApp message to our dedicated support hotline at **+92 300 0000000** or email **support@zeronestore.com** with your Order ID and photo of the item. Our team will schedule the replacement within 24 hours.'
+        content: 'Simply send a WhatsApp message to our dedicated support hotline at **+92 316 8037221** or email **support@zeronestore.com** with your Order ID and photo of the item. Our team will schedule the replacement within 24 hours.'
       }
     ]
   },

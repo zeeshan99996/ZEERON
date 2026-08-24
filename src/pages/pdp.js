@@ -206,7 +206,7 @@ export function renderProductDetailPage(params = {}) {
                 </button>
                 <div class="accordion-content">
                   <p><strong>Shipping:</strong> We dispatch all orders within 24 hours. Transit times are 2-3 days for Karachi, Lahore, and Islamabad, and 3-5 days nationwide.</p>
-                  <p><strong>Exchanges:</strong> If your ring or chain size does not fit, message our WhatsApp support (+92 300 0000000) within 7 days for a free swap.</p>
+                  <p><strong>Exchanges:</strong> If your ring or chain size does not fit, message our WhatsApp support (+92 316 8037221) within 7 days for a free swap.</p>
                 </div>
               </div>
             </div>

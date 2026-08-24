@@ -49,7 +49,7 @@ export function renderPolicyPage(policyKey = 'shipping') {
             <h3>Need further assistance?</h3>
             <p>Our dedicated support specialists are ready to help you with exchange requests, delivery updates, and sizing inquiries.</p>
             <div class="policy-cta-row">
-              <a href="https://wa.me/923000000000" target="_blank" class="btn btn-primary">WhatsApp Customer Care</a>
+              <a href="https://wa.me/923168037221" target="_blank" class="btn btn-primary">WhatsApp Customer Care</a>
               <a href="#/pages/contact" class="btn btn-secondary">Contact Form</a>
             </div>
           </div>

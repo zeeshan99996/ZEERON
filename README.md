@@ -96,9 +96,10 @@ ZERONE STORE/
 
 ## 📱 WhatsApp Configuration
 
-To update the WhatsApp support number, search for `923000000000` in:
+To update the WhatsApp support number, search for `923168037221` in:
 - `src/js/components.js`
 - `src/js/checkout.js`
 - `src/pages/contact.js`
+- `src/pages/policies.js`
 
-Replace with your active business WhatsApp phone number (e.g. `923XXXXXXXXX`).
+Configured with business WhatsApp number: `+92 316 8037221` (`https://wa.me/923168037221`).
