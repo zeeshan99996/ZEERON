@@ -53,7 +53,6 @@ export function renderContactPage() {
                 <div class="cm-content">
                   <strong>Operations & Dispatch Hub</strong>
                   <span>Sabzwari Town, Multan, Pakistan</span>
-                  <span class="subtext">Mon - Sat: 10:00 AM - 9:00 PM (PKT)</span>
                 </div>
               </div>
             </div>
