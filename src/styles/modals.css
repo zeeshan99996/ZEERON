@@ -67,7 +67,8 @@
   font-size: 0.75rem;
   font-weight: 700;
   text-transform: uppercase;
-  color: var(--brand-accent);
+  color: var(--text-muted);
+  letter-spacing: 0.05em;
 }
 
 .qv-title {
@@ -139,8 +140,14 @@
   display: block;
   font-size: 0.8125rem;
   font-weight: 700;
-  color: var(--brand-accent);
+  color: var(--text-primary);
+  text-decoration: underline;
   text-align: center;
+  transition: color var(--transition-fast);
+}
+
+.qv-full-details-link:hover {
+  color: var(--text-secondary);
 }
 
 /* Live Search Modal Overlay */

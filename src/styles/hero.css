@@ -436,7 +436,8 @@
   font-size: 0.8125rem;
   font-weight: 700;
   text-transform: uppercase;
-  color: var(--brand-accent);
+  color: var(--text-muted);
+  letter-spacing: 0.06em;
   margin-bottom: 0.4rem;
 }
 
@@ -446,8 +447,14 @@
   margin-bottom: 0.75rem;
 }
 
+.spotlight-title a {
+  color: var(--text-primary);
+  transition: opacity var(--transition-fast), color var(--transition-fast);
+}
+
 .spotlight-title a:hover {
-  color: var(--brand-accent);
+  color: var(--text-secondary);
+  opacity: 0.85;
 }
 
 .spotlight-rating-row {
