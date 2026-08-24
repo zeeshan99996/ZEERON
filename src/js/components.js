@@ -29,12 +29,16 @@ export function renderHeader() {
           </span>
           <span class="marquee-sep">&bull;</span>
           <span class="marquee-item">
-            <strong>7-DAY HASSLE-FREE EXCHANGE</strong>
+            <strong>FAST DISPATCH NATIONWIDE</strong>
           </span>
           <span class="marquee-sep">&bull;</span>
           <span class="marquee-item">
             <span class="announcement-pulse"></span>
             <strong>FREE DELIVERY ON ORDERS OVER RS. 3,000</strong>
+          </span>
+          <span class="marquee-sep">&bull;</span>
+          <span class="marquee-item">
+            <strong>CASH ON DELIVERY (COD) AVAILABLE</strong>
           </span>
           <span class="marquee-sep">&bull;</span>
           <span class="marquee-item">
@@ -54,12 +58,16 @@ export function renderHeader() {
           </span>
           <span class="marquee-sep">&bull;</span>
           <span class="marquee-item">
-            <strong>7-DAY HASSLE-FREE EXCHANGE</strong>
+            <strong>FAST DISPATCH NATIONWIDE</strong>
           </span>
           <span class="marquee-sep">&bull;</span>
           <span class="marquee-item">
             <span class="announcement-pulse"></span>
             <strong>FREE DELIVERY ON ORDERS OVER RS. 3,000</strong>
+          </span>
+          <span class="marquee-sep">&bull;</span>
+          <span class="marquee-item">
+            <strong>CASH ON DELIVERY (COD) AVAILABLE</strong>
           </span>
           <span class="marquee-sep">&bull;</span>
           <span class="marquee-item">
