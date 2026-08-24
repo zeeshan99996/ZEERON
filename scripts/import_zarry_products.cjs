@@ -107,7 +107,7 @@ async function run() {
       features.push('Premium High-Durability Craftsmanship');
       features.push('Waterproof, Sweatproof & Tarnish-Resistant');
       features.push('Carefully Inspected Quality Finish');
-      features.push('Free Doorstep Delivery & COD Available');
+      features.push('Free Doorstep Delivery Available');
     }
 
     if (Object.keys(specs).length === 0) {

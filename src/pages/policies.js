@@ -26,7 +26,7 @@ export function renderPolicyPage(policyKey = 'shipping') {
 
           <!-- Policy Tab Links -->
           <div class="category-filter-pills policy-pills">
-            <a href="#/policies/shipping" class="cat-pill-btn ${policyKey === 'shipping' ? 'active' : ''}">🚚 Shipping &amp; COD</a>
+            <a href="#/policies/shipping" class="cat-pill-btn ${policyKey === 'shipping' ? 'active' : ''}">🚚 Shipping &amp; Delivery</a>
             <a href="#/policies/refund" class="cat-pill-btn ${policyKey === 'refund' ? 'active' : ''}">🔄 7-Day Exchange</a>
             <a href="#/policies/privacy" class="cat-pill-btn ${policyKey === 'privacy' ? 'active' : ''}">🔒 Privacy Policy</a>
             <a href="#/policies/terms" class="cat-pill-btn ${policyKey === 'terms' ? 'active' : ''}">📜 Terms of Service</a>

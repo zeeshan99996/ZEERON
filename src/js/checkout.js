@@ -37,7 +37,7 @@ export class CheckoutModal {
 
     this.container.innerHTML = `
       <div class="modal-backdrop ${isOpen ? 'active' : ''}" id="checkout-backdrop"></div>
-      <div class="checkout-modal ${isOpen ? 'active' : ''}" id="checkout-modal" role="dialog" aria-modal="true" aria-label="Cash on Delivery Checkout">
+      <div class="checkout-modal ${isOpen ? 'active' : ''}" id="checkout-modal" role="dialog" aria-modal="true" aria-label="Checkout">
         <button class="modal-close-btn" id="close-checkout-btn" aria-label="Close checkout">&times;</button>
 
         ${this.currentStep === 'form' ? `
@@ -188,7 +188,7 @@ export class CheckoutModal {
               </div>
               <div class="success-row">
                 <span class="label">Payment Method</span>
-                <span class="val">Cash on Delivery (COD)</span>
+                <span class="val">Pay on Delivery</span>
               </div>
               <div class="success-row">
                 <span class="label">Total Amount to Pay</span>
@@ -276,7 +276,7 @@ export class CheckoutModal {
         discount: state.getDiscountAmount(),
         total: state.getCartTotal(),
         coupon: state.coupon ? state.coupon.code : null,
-        paymentMethod: 'Cash on Delivery (COD)',
+        paymentMethod: 'Pay on Delivery',
         customer: {
           name,
           phone,

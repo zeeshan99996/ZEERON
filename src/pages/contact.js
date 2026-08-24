@@ -100,7 +100,7 @@ export function renderContactPage() {
                 <label for="contact-subject" class="form-label">Subject <span class="required">*</span></label>
                 <select id="contact-subject" class="form-select">
                   <option value="General Inquiry">General Question / Ring Sizing</option>
-                  <option value="Track Order">Track My COD Order</option>
+                  <option value="Track Order">Track My Order</option>
                   <option value="Exchange Request">7-Day Free Exchange Request</option>
                   <option value="Bulk Order">Wholesale / Corporate Bulk Order</option>
                 </select>

@@ -10,7 +10,7 @@ export function renderCatalogPage(params = {}) {
   const title = categoryInfo ? categoryInfo.name : 'All Accessories & Streetwear';
   const description = categoryInfo 
     ? categoryInfo.description 
-    : 'Discover our entire collection of 316L stainless steel chains, signet rings, polarized sunglasses, and curated jewelry with nationwide Free Cash on Delivery.';
+    : 'Discover our entire collection of 316L stainless steel chains, signet rings, polarized sunglasses, and curated jewelry with nationwide Free Delivery.';
 
   return `
     <div class="page catalog-page">

@@ -25,7 +25,7 @@ export function renderHeader() {
           </span>
           <span class="marquee-sep">&bull;</span>
           <span class="marquee-item">
-            <strong>CASH ON DELIVERY (COD) AVAILABLE</strong>
+            <strong>PREMIUM 316L STAINLESS STEEL &amp; UV400 EYEWEAR</strong>
           </span>
           <span class="marquee-sep">&bull;</span>
           <span class="marquee-item">
@@ -38,7 +38,7 @@ export function renderHeader() {
           </span>
           <span class="marquee-sep">&bull;</span>
           <span class="marquee-item">
-            <strong>CASH ON DELIVERY (COD) AVAILABLE</strong>
+            <strong>PREMIUM 316L STAINLESS STEEL &amp; UV400 EYEWEAR</strong>
           </span>
           <span class="marquee-sep">&bull;</span>
           <span class="marquee-item">
@@ -54,7 +54,7 @@ export function renderHeader() {
           </span>
           <span class="marquee-sep">&bull;</span>
           <span class="marquee-item">
-            <strong>CASH ON DELIVERY (COD) AVAILABLE</strong>
+            <strong>PREMIUM 316L STAINLESS STEEL &amp; UV400 EYEWEAR</strong>
           </span>
           <span class="marquee-sep">&bull;</span>
           <span class="marquee-item">
@@ -67,7 +67,7 @@ export function renderHeader() {
           </span>
           <span class="marquee-sep">&bull;</span>
           <span class="marquee-item">
-            <strong>CASH ON DELIVERY (COD) AVAILABLE</strong>
+            <strong>PREMIUM 316L STAINLESS STEEL &amp; UV400 EYEWEAR</strong>
           </span>
           <span class="marquee-sep">&bull;</span>
           <span class="marquee-item">
@@ -162,14 +162,14 @@ export function renderHeader() {
             <li><a href="#/collections/${cat.slug}" class="mobile-nav-link sub-link"><span>${cat.name}</span> <span class="badge badge-subtle">${cat.badge}</span></a></li>
           `).join('')}
           <li class="mobile-nav-section-title">Policies</li>
-          <li><a href="#/policies/shipping" class="mobile-nav-link">🚚 Delivery &amp; COD Info</a></li>
+          <li><a href="#/policies/shipping" class="mobile-nav-link">🚚 Shipping &amp; Delivery Info</a></li>
           <li><a href="#/policies/refund" class="mobile-nav-link">🔄 7-Day Exchange Policy</a></li>
         </ul>
       </div>
       <div class="mobile-nav-footer">
         <div class="mobile-trust-strip">
-          <span>✓ Cash on Delivery</span>
-          <span>✓ Free Exchange</span>
+          <span>✓ Free Nationwide Shipping</span>
+          <span>✓ 7-Day Free Exchange</span>
         </div>
       </div>
     </div>
@@ -381,7 +381,7 @@ export function renderQuickViewModal() {
 
             <div class="qv-trust-strip">
               <span>✓ Free Delivery</span>
-              <span>✓ Cash on Delivery (COD)</span>
+              <span>✓ 100% Quality Checked</span>
               <span>✓ 7-Day Exchange</span>
             </div>
             <a href="#/products/${product.slug}" class="qv-full-details-link">View Full Product Specifications &amp; Reviews &rarr;</a>

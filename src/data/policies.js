@@ -15,8 +15,8 @@ export const POLICIES = {
 - Orders placed before 4:00 PM (PKT) Monday through Saturday are processed and dispatched on the same day.`
       },
       {
-        heading: 'Cash on Delivery (COD)',
-        content: 'We provide Cash on Delivery across all serviceable postal codes. You simply pay the rider in cash when your parcel arrives at your doorstep. Please make sure you have the exact cash amount ready upon delivery.'
+        heading: 'Order Processing & Dispatch',
+        content: 'All orders are processed and packed in protective packaging at our fulfillment center. You will receive dispatch updates directly on your phone.'
       },
       {
         heading: 'Order Tracking & SMS Updates',
@@ -76,7 +76,7 @@ export const POLICIES = {
       },
       {
         heading: 'Order Confirmation & Verification',
-        content: 'For Cash on Delivery orders, our team may verify your delivery address via automated WhatsApp or voice verification prior to dispatch.'
+        content: 'For all orders, our team may verify your delivery details via automated WhatsApp or SMS verification prior to dispatch.'
       },
       {
         heading: 'Intellectual Property',
@@ -96,8 +96,8 @@ export const FAQS = [
     a: 'Yes! We offer free delivery nationwide on every single order with no hidden handling or courier fees.'
   },
   {
-    q: 'Can I pay via Cash on Delivery (COD)?',
-    a: 'Yes, Cash on Delivery is available across Pakistan. You pay in cash directly to the courier rider upon delivery.'
+    q: 'How do I place an order?',
+    a: 'Simply select your favorite item, click Buy Now or Place Order, enter your delivery address, and your order will be confirmed instantly.'
   },
   {
     q: 'What if my ring size is incorrect?',
@@ -108,7 +108,7 @@ export const FAQS = [
     a: 'All our steel chains, rings, and bracelets are crafted from solid 316L surgical stainless steel or titanium alloy, which are 100% rust-proof, waterproof, and non-tarnishing.'
   },
   {
-    q: 'Can I open and inspect the parcel before paying?',
-    a: 'Depending on the courier policy in your sector, riders allow verification of the ZERONE seal. If you have any issue upon opening, our 7-day exchange guarantee protects you completely.'
+    q: 'Can I open and inspect the parcel upon arrival?',
+    a: 'Depending on courier guidelines in your sector, riders allow verification of the ZERONE package seal. If you have any issue upon opening, our 7-day exchange guarantee protects you completely.'
   }
 ];

@@ -263,7 +263,7 @@ export const PRODUCTS = [
       "Premium High-Durability Craftsmanship",
       "Waterproof, Sweatproof & Tarnish-Resistant",
       "Carefully Inspected Quality Finish",
-      "Free Doorstep Delivery & COD Available"
+      "Free Doorstep Delivery Available"
     ],
     "specifications": {
       "Material": "316L Stainless Steel / Premium Alloy",
@@ -1367,7 +1367,7 @@ export const PRODUCTS = [
       "Premium High-Durability Craftsmanship",
       "Waterproof, Sweatproof & Tarnish-Resistant",
       "Carefully Inspected Quality Finish",
-      "Free Doorstep Delivery & COD Available"
+      "Free Doorstep Delivery Available"
     ],
     "specifications": {
       "Material": "316L Stainless Steel / Premium Alloy",
@@ -1942,7 +1942,7 @@ export const PRODUCTS = [
       "Premium High-Durability Craftsmanship",
       "Waterproof, Sweatproof & Tarnish-Resistant",
       "Carefully Inspected Quality Finish",
-      "Free Doorstep Delivery & COD Available"
+      "Free Doorstep Delivery Available"
     ],
     "specifications": {
       "Material": "316L Stainless Steel / Premium Alloy",
