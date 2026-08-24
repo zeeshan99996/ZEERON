@@ -208,12 +208,6 @@ export function renderHomePage() {
                     <span>Buy Now</span>
                   </button>
                 </div>
-
-                <div class="spotlight-trust-footer">
-                  <span>💵 Cash on Delivery</span>
-                  <span>📦 Free Hardcase & Pouch</span>
-                  <span>🔄 7-Day Exchange</span>
-                </div>
               </div>
             </div>
           </div>
