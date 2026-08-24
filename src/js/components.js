@@ -299,7 +299,6 @@ export function renderFooter() {
               <input type="email" required placeholder="Enter your email address" class="newsletter-input" />
               <button type="submit" class="btn btn-primary newsletter-submit">Join</button>
             </form>
-            <span class="newsletter-disclaimer">Instant 10% code: <strong>ZERONE10</strong></span>
           </div>
         </div>
       </div>

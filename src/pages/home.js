@@ -288,7 +288,6 @@ export function renderHomePage() {
                 <input type="email" required placeholder="Enter your email address..." class="newsletter-inline-input" />
                 <button type="submit" class="btn btn-primary newsletter-inline-btn">Claim 10% Off</button>
               </form>
-              <p class="newsletter-note">Use code <strong>ZERONE10</strong> at checkout for instant 10% discount.</p>
             </div>
           </div>
         </div>

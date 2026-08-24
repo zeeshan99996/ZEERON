@@ -137,35 +137,10 @@ export function renderProductDetailPage(params = {}) {
               </div>
             </div>
 
-            <!-- Value Proposition Badges -->
-            <div class="pdp-value-props">
-              <div class="vp-box">
-                <span class="vp-icon">🚚</span>
-                <div>
-                  <strong>Free Express Delivery</strong>
-                  <p>2-4 business days across Pakistan</p>
-                </div>
-              </div>
-              <div class="vp-box">
-                <span class="vp-icon">💵</span>
-                <div>
-                  <strong>Cash on Delivery (COD)</strong>
-                  <p>Pay cash when package reaches your door</p>
-                </div>
-              </div>
-              <div class="vp-box">
-                <span class="vp-icon">🔄</span>
-                <div>
-                  <strong>7-Day Free Exchange</strong>
-                  <p>Hassle-free size or design replacement</p>
-                </div>
-              </div>
-            </div>
-
             <!-- Accordion Details -->
-            <div class="pdp-accordions">
-              <!-- Item 1: Full Description -->
-              <div class="accordion-item open" id="acc-desc">
+            <div class="pdp-accordions" id="pdp-accordions">
+              <!-- Item 1: Description & Details -->
+              <div class="accordion-item active" id="acc-details">
                 <button class="accordion-header" aria-expanded="true">
                   <span>Product Details &amp; Craftsmanship</span>
                   <span class="accordion-icon">&minus;</span>
@@ -195,18 +170,6 @@ export function renderProductDetailPage(params = {}) {
                       `).join('')}
                     </tbody>
                   </table>
-                </div>
-              </div>
-
-              <!-- Item 3: Shipping & Exchange Policy -->
-              <div class="accordion-item" id="acc-shipping">
-                <button class="accordion-header" aria-expanded="false">
-                  <span>Free Delivery &amp; 7-Day Exchange</span>
-                  <span class="accordion-icon">+</span>
-                </button>
-                <div class="accordion-content">
-                  <p><strong>Shipping:</strong> We dispatch all orders within 24 hours. Transit times are 2-3 days for Karachi, Lahore, and Islamabad, and 3-5 days nationwide.</p>
-                  <p><strong>Exchanges:</strong> If your ring or chain size does not fit, message our WhatsApp support (+92 316 8037221) within 7 days for a free swap.</p>
                 </div>
               </div>
             </div>
