@@ -84,19 +84,8 @@ export function renderHomePage() {
                 <div class="container hero-slide-content-wrap">
                   <div class="hero-slide-content centered-slide-content">
                     <h1 class="hero-slide-headline">
-                      ${slide.title}
+                      <a href="${slide.ctaLink}" class="hero-headline-link" aria-label="Shop ${slide.title} Collection">${slide.title}</a>
                     </h1>
-
-                    <p class="hero-slide-subtext">
-                      ${slide.description}
-                    </p>
-
-                    <div class="hero-cta-group centered-cta-group">
-                      <a href="${slide.ctaLink}" class="btn btn-primary hero-cta-btn">
-                        <span>${slide.ctaText}</span>
-                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
-                      </a>
-                    </div>
                   </div>
                 </div>
               </div>
