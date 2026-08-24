@@ -420,7 +420,9 @@ class App {
     if (clearBtn && input) {
       clearBtn.addEventListener('click', () => {
         input.value = '';
-        input.focus();
+        if (state.activeModal === 'search') {
+          input.focus();
+        }
         if (resultsArea) {
           resultsArea.innerHTML = `<div class="search-placeholder-msg"><p>Type keywords to search our entire inventory in real time...</p></div>`;
         }
@@ -463,14 +465,24 @@ class App {
         `;
 
         resultsArea.querySelectorAll('[data-action="close-search"]').forEach(item => {
-          item.addEventListener('click', () => state.closeModal());
+          item.addEventListener('click', () => {
+            if (input) input.blur();
+            state.closeModal();
+          });
         });
       }
     };
 
     if (input) {
       input.addEventListener('input', (e) => performSearch(e.target.value));
-      setTimeout(() => input.focus(), 150);
+      // Only focus if the search modal is actively open
+      if (state.activeModal === 'search') {
+        setTimeout(() => {
+          if (state.activeModal === 'search') {
+            input.focus();
+          }
+        }, 150);
+      }
     }
 
     tags.forEach(tag => {

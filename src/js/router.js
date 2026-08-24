@@ -29,6 +29,11 @@ export class Router {
     const hash = window.location.hash || '#/';
     const path = hash.replace(/^#/, '') || '/';
     
+    // Blur any active element (prevents keyboard from popping up on navigation)
+    if (document.activeElement && typeof document.activeElement.blur === 'function') {
+      document.activeElement.blur();
+    }
+
     state.currentRoute = path;
     window.scrollTo({ top: 0, behavior: 'instant' });
 
