@@ -143,7 +143,7 @@ export class CartDrawer {
             <!-- Action Buttons -->
             <button class="btn btn-primary btn-block cart-checkout-btn" id="cart-checkout-btn">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="4" width="22" height="16" rx="2" ry="2"></rect><line x1="1" y1="10" x2="23" y2="10"></line></svg>
-              <span>Order Cash on Delivery (COD)</span>
+              <span>Place Order</span>
             </button>
 
             <!-- Trust Pills -->
