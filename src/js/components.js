@@ -21,7 +21,7 @@ export function renderHeader() {
         <div class="marquee-track">
           <span class="marquee-item">
             <span class="announcement-pulse"></span>
-            <strong>Get Free Delivery .Upto 3000 + Shopping</strong>
+            <strong>FREE DELIVERY ON ORDERS OVER RS. 3,000</strong>
           </span>
           <span class="marquee-sep">&bull;</span>
           <span class="marquee-item">
@@ -34,7 +34,7 @@ export function renderHeader() {
           <span class="marquee-sep">&bull;</span>
           <span class="marquee-item">
             <span class="announcement-pulse"></span>
-            <strong>Get Free Delivery .Upto 3000 + Shopping</strong>
+            <strong>FREE DELIVERY ON ORDERS OVER RS. 3,000</strong>
           </span>
           <span class="marquee-sep">&bull;</span>
           <span class="marquee-item">
@@ -46,7 +46,7 @@ export function renderHeader() {
         <div class="marquee-track" aria-hidden="true">
           <span class="marquee-item">
             <span class="announcement-pulse"></span>
-            <strong>Get Free Delivery .Upto 3000 + Shopping</strong>
+            <strong>FREE DELIVERY ON ORDERS OVER RS. 3,000</strong>
           </span>
           <span class="marquee-sep">&bull;</span>
           <span class="marquee-item">
@@ -59,7 +59,7 @@ export function renderHeader() {
           <span class="marquee-sep">&bull;</span>
           <span class="marquee-item">
             <span class="announcement-pulse"></span>
-            <strong>Get Free Delivery .Upto 3000 + Shopping</strong>
+            <strong>FREE DELIVERY ON ORDERS OVER RS. 3,000</strong>
           </span>
           <span class="marquee-sep">&bull;</span>
           <span class="marquee-item">
