@@ -354,8 +354,8 @@ export const PRODUCTS = [
     isNewArrival: false,
     isBestSeller: true,
     images: [
-      'https://images.unsplash.com/photo-1611591475155-4284fa2c2e7f?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=800&q=80'
+      'https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=800&q=80',
+      'https://images.unsplash.com/photo-1598560917505-59a3ad559071?auto=format&fit=crop&w=800&q=80'
     ],
     variants: [
       { id: 'v-silver', name: 'Color', value: 'Silver 316L Steel' },
@@ -397,8 +397,8 @@ export const PRODUCTS = [
     isNewArrival: true,
     isBestSeller: true,
     images: [
-      'https://images.unsplash.com/photo-1611591475155-4284fa2c2e7f?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=800&q=80'
+      'https://images.unsplash.com/photo-1598560917505-59a3ad559071?auto=format&fit=crop&w=800&q=80',
+      'https://images.unsplash.com/photo-1590548784585-643d2b9f2925?auto=format&fit=crop&w=800&q=80'
     ],
     variants: [
       { id: 'v-black', name: 'Leather', value: 'Midnight Black' },
@@ -436,8 +436,8 @@ export const PRODUCTS = [
     isNewArrival: false,
     isBestSeller: false,
     images: [
-      'https://images.unsplash.com/photo-1611591475155-4284fa2c2e7f?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1605100804763-247f67b3557e?auto=format&fit=crop&w=800&q=80'
+      'https://images.unsplash.com/photo-1573408301185-9146fe634ad0?auto=format&fit=crop&w=800&q=80',
+      'https://images.unsplash.com/photo-1590548784585-643d2b9f2925?auto=format&fit=crop&w=800&q=80'
     ],
     variants: [
       { id: 'v-8mm', name: 'Bead Size', value: '8mm Natural Stones' }
@@ -473,8 +473,8 @@ export const PRODUCTS = [
     isNewArrival: true,
     isBestSeller: false,
     images: [
-      'https://images.unsplash.com/photo-1611591475155-4284fa2c2e7f?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=800&q=80'
+      'https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=800&q=80',
+      'https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?auto=format&fit=crop&w=800&q=80'
     ],
     variants: [
       { id: 'v-silver', name: 'Color', value: 'Polished Silver' },
@@ -516,7 +516,7 @@ export const PRODUCTS = [
     isBestSeller: true,
     images: [
       'https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1611591475155-4284fa2c2e7f?auto=format&fit=crop&w=800&q=80'
+      'https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?auto=format&fit=crop&w=800&q=80'
     ],
     variants: [
       { id: 'v-50cm', name: 'Length', value: '50 cm (20 inch - Chest line)' },
@@ -639,7 +639,7 @@ export const PRODUCTS = [
     isBestSeller: true,
     images: [
       'https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1611591475155-4284fa2c2e7f?auto=format&fit=crop&w=800&q=80'
+      'https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?auto=format&fit=crop&w=800&q=80'
     ],
     variants: [
       { id: 'v-silver', name: 'Color', value: 'Rhodium Silver' },
@@ -720,7 +720,7 @@ export const PRODUCTS = [
     isBestSeller: false,
     images: [
       'https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1611591475155-4284fa2c2e7f?auto=format&fit=crop&w=800&q=80'
+      'https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=800&q=80'
     ],
     variants: [
       { id: 'v-white-pearl', name: 'Pearl Style', value: 'Organic Baroque White Pearl' }
@@ -758,7 +758,7 @@ export const PRODUCTS = [
     isBestSeller: true,
     images: [
       'https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?auto=format&fit=crop&w=800&q=80',
-      'https://images.unsplash.com/photo-1611591475155-4284fa2c2e7f?auto=format&fit=crop&w=800&q=80'
+      'https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=800&q=80'
     ],
     variants: [
       { id: 'v-silver', name: 'Finish', value: 'Platinum Silver / Clear' },
