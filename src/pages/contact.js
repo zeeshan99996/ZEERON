@@ -38,14 +38,14 @@ export function renderContactPage() {
               </a>
 
               <!-- Email Card -->
-              <div class="contact-method-item">
+              <a href="mailto:zeeronstoreofficial@gmail.com" class="contact-method-item">
                 <div class="cm-icon">✉️</div>
                 <div class="cm-content">
                   <strong>Email Inquiries</strong>
-                  <span>support@zeronestore.com</span>
+                  <span>zeeronstoreofficial@gmail.com</span>
                   <span class="subtext">Replies within 12-24 hours</span>
                 </div>
-              </div>
+              </a>
 
               <!-- Hours & Location -->
               <div class="contact-method-item">
