@@ -64,7 +64,7 @@ export class CheckoutModal {
 
                 <div class="form-row">
                   <div class="form-group">
-                    <label for="checkout-phone" class="form-label">Phone Number (Active for SMS) <span class="required">*</span></label>
+                    <label for="checkout-phone" class="form-label">Phone Number <span class="required">*</span></label>
                     <input type="tel" id="checkout-phone" required placeholder="0300 1234567" pattern="[0-9+ -]{10,15}" class="form-input" />
                   </div>
                   <div class="form-group">
