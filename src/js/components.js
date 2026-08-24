@@ -241,40 +241,6 @@ export function renderProductCard(product) {
 export function renderFooter() {
   return `
     <footer class="main-footer" id="main-footer">
-      <!-- Trust Banner Bar -->
-      <div class="footer-trust-strip">
-        <div class="container footer-trust-grid">
-          <div class="trust-pill-box">
-            <div class="trust-icon">🚚</div>
-            <div class="trust-content">
-              <strong>Free Nationwide Delivery</strong>
-              <p>On all orders across Pakistan</p>
-            </div>
-          </div>
-          <div class="trust-pill-box">
-            <div class="trust-icon">💵</div>
-            <div class="trust-content">
-              <strong>Cash on Delivery (COD)</strong>
-              <p>Pay cash when package arrives</p>
-            </div>
-          </div>
-          <div class="trust-pill-box">
-            <div class="trust-icon">🔄</div>
-            <div class="trust-content">
-              <strong>7-Day Free Exchange</strong>
-              <p>Hassle-free size & style swap</p>
-            </div>
-          </div>
-          <div class="trust-pill-box">
-            <div class="trust-icon">🛡️</div>
-            <div class="trust-content">
-              <strong>316L Stainless Steel</strong>
-              <p>Tarnish-free & 100% waterproof</p>
-            </div>
-          </div>
-        </div>
-      </div>
-
       <!-- Main Footer Columns -->
       <div class="footer-main">
         <div class="container footer-grid">
@@ -315,8 +281,8 @@ export function renderFooter() {
             <h4 class="footer-heading">Customer Care</h4>
             <ul class="footer-links">
               <li><a href="#/pages/contact">Contact Us & WhatsApp</a></li>
-              <li><a href="#/policies/shipping">Free Delivery & COD Policy</a></li>
-              <li><a href="#/policies/refund">7-Day Exchange Policy</a></li>
+              <li><a href="#/policies/shipping">Shipping & Delivery Policy</a></li>
+              <li><a href="#/policies/refund">Exchange & Return Policy</a></li>
               <li><a href="#/policies/privacy">Privacy Policy</a></li>
               <li><a href="#/policies/terms">Terms of Service</a></li>
             </ul>
@@ -338,12 +304,7 @@ export function renderFooter() {
       <!-- Bottom Bar -->
       <div class="footer-bottom">
         <div class="container footer-bottom-inner">
-          <p class="copyright">&copy; ${new Date().getFullYear()} ZERONE STORE. All Rights Reserved. Built for high performance.</p>
-          <div class="payment-partners">
-            <span class="partner-badge">💵 Cash on Delivery</span>
-            <span class="partner-badge">🚚 TCS Express</span>
-            <span class="partner-badge">🐆 Leopards Courier</span>
-          </div>
+          <p class="copyright">&copy; ${new Date().getFullYear()} ZERONE STORE. All Rights Reserved.</p>
         </div>
       </div>
     </footer>
